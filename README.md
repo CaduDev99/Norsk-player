@@ -1,5 +1,13 @@
 # Norsk Player
 
+## Aplicativo Android nativo
+
+O cliente Android instalável fica em android/. Ele usa Media3 e um serviço de reprodução em segundo plano, com controles de mídia do Android. O servidor Node descrito abaixo fornece o acervo.
+
+Instale o APK Android fornecido na versão do projeto. Inicie start.cmd no PC e informe no aplicativo o endereço local exibido no terminal. O telefone e o PC precisam estar na mesma rede.
+
+Para compilar o APK, abra android/ no Android Studio ou execute gradlew.bat assembleDebug dentro dessa pasta com o Android SDK 36 e um JDK compatível. O APK de depuração é gerado em android/app/build/outputs/apk/debug/app-debug.apk.
+
 Player doméstico de músicas e vídeos com interface responsiva em português. O servidor lê os arquivos existentes e transmite a mídia ao navegador. Nenhum arquivo do acervo é movido ou copiado.
 
 ## Iniciar no Windows
