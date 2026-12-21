@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101b20"><link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/icon-192.png"><link rel="manifest" href="/manifest.webmanifest"><link rel="stylesheet" href="/style.css"><title>Norsk Player</title></head>
+<body><div class="shell">
+<aside class="sidebar"><a class="brand" href="#home"><span class="brandmark">ᛟ</span><span>NORSK<small>PLAYER</small></span></a>
+<div class="side-label">BIBLIOTECA</div>
+<nav id="side-nav" class="side-nav"></nav>
+<div class="side-bottom"><span class="status-dot"></span> Acervo local <small>Servidor doméstico</small></div></aside>
+<main><header class="topbar"><div class="mobile-brand"><span class="brandmark">ᛟ</span> NORSK</div><label class="search"><span aria-hidden="true">⌕</span><input id="search" placeholder="Buscar músicas, vídeos ou artistas" aria-label="Buscar no acervo"></label><button id="refresh" class="icon-btn" title="Atualizar acervo" aria-label="Atualizar acervo">↻</button></header>
+<section class="hero"><div class="hero-art"></div><div class="hero-content"><div class="eyebrow"><span class="line"></span> ACERVO PESSOAL</div><h1>Seu salão de mídia</h1><p>Músicas e vídeos do seu servidor doméstico.</p><button class="primary" id="shuffle">▶ &nbsp; Reproduzir aleatoriamente</button></div></section>
+<section class="library"><div class="section-head"><div><div class="eyebrow muted">EXPLORAR</div><h2 id="view-title">Todas as mídias</h2></div><button id="new-playlist" class="subtle">＋ Playlist</button></div>
+<div id="filters" class="filters"></div><div id="content" aria-live="polite"></div></section></main>
+</div>
+<div id="player" class="player hidden"><div class="now"><div class="cover" id="now-cover">ᛟ</div><div class="now-text"><strong id="now-title"></strong><small id="now-artist"></small></div></div>
+<div class="transport"><button id="prev" aria-label="Anterior">❮❮</button><button id="toggle" class="play" aria-label="Reproduzir">▶</button><button id="next" aria-label="Próxima">❯❯</button></div>
+<div class="progress"><span id="elapsed">0:00</span><input id="seek" type="range" min="0" max="100" value="0" aria-label="Posição"><span id="duration">0:00</span></div>
+<button id="video-open" class="subtle hidden">Vídeo</button></div>
+<video id="video" muted playsinline class="video-view hidden"></video><audio id="audio" preload="metadata"></audio>
+<dialog id="dialog"><form id="dialog-form"><h2 id="dialog-title">Nova playlist</h2><input id="playlist-name" placeholder="Nome da playlist" maxlength="80"><div id="dialog-items"></div><div class="dialog-actions"><button type="button" id="cancel">Cancelar</button><button class="primary" type="submit">Salvar</button></div></form></dialog>
+<div id="toast" role="status"></div>
+<script type="module" src="/app.js"></script></body></html>
